@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Trade Partners</string>
+    <string name="contragents">Всички контрагенти</string>
+    <string name="partners">(партньори, клиенти, доставчици)</string>
+    <string name="favourite">favourite</string>
+    <string name="menu_title">Начало</string>
+    <string name="menu_favourites">Любими</string>
+    <string name="contact_details">Данни за контакт</string>
+    <string name="company_details">Данни за фирмата</string>
+    <string name="bulstat">Булстат:</string>
+    <string name="edit">Редактирай</string>
+    <string name="contragent_edit">Редакция на Контрагент</string>
+    <string name="name">Име *</string>
+    <string name="enter_name">Въведете име</string>
+    <string name="email">Email</string>
+    <string name="enter_email">Въведете email</string>
+    <string name="phone">Телефон</string>
+    <string name="enter_phone">Въведете телефон</string>
+    <string name="enter_bulstat">Въведете булстат</string>
+    <string name="address">Адрес</string>
+    <string name="enter_address">Въведете адрес</string>
+    <string name="save">Запази промените</string>
+    <string name="favourite_contragents">Любими контрагенти</string>
+    <string name="no_favourites">Няма добавени любими контрагенти</string>
+</resources>

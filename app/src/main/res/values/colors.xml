@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface">#ECEAEA</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#212121</color>
+    <color name="gray_700">#616161</color>
+    <color name="red">#FFD32F2F</color>
+    <color name="primary">#444444</color>
+    <color name="colorPrimary">#444444</color>
+</resources>

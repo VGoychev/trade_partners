@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:orientation="horizontal"
+    android:background="@drawable/contragent_item_border"
+    android:layout_margin="4dp"
+    >
+
+    <ImageView
+        android:id="@+id/imageViewIcon"
+        android:layout_width="40dp"
+        android:layout_height="60dp"
+        android:src="@drawable/outline_contact_page_24"
+        android:layout_marginEnd="12dp"/>
+
+    <LinearLayout
+        android:layout_weight="2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/textViewName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Contragent Name"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/textViewPhone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="+359 877 3459 329"
+        android:textSize="14sp"
+        android:textColor="@color/gray_700"/>
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/buttonFavourite"
+        android:layout_weight="0"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:src="@drawable/ic_favorite_border"
+        android:contentDescription="@string/favourite"
+        android:background="?attr/selectableItemBackgroundBorderless" />
+
+</LinearLayout>
